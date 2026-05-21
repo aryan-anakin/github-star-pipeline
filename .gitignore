@@ -1,0 +1,12 @@
+.env
+*.json
+*.log
+*.txt
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
